@@ -1,0 +1,49 @@
+[
+  {
+    "id": "d5a96812-4f28-47bc-a754-74abe1020b6e",
+    "userId": "4fbd59aa-dbaf-4e5b-959c-a3488607fecd",
+    "username": "dnnn",
+    "problemId": 1,
+    "verdict": "runtime_error",
+    "code": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        # Dictionary to store the numbers we've seen and their indices\n        # Format will be: {number: index}\n        num_map = {}\n        \n        for i, num in enumerate(nums):\n            # Calculate the number needed to reach the target\n            complement = target - num\n            \n            # If the complement is already in our dictionary, we found our pair\n            if complement in num_map:\n                return [num_map[complement], i]\n            \n            # Otherwise, add the current number and its index to the dictionary\n            num_map[num] = i\n            \n        return [] # Return empty list if no solution is found (though the prompt guarantees one)",
+    "results": [
+      {
+        "testCaseId": 1,
+        "input": "[2,7,11,15]\n9",
+        "expected": "[0, 1]",
+        "actual": "  File \"C:\\Users\\nilam\\AppData\\Local\\Temp\\codeinsight_1775110373712_r8p3wu9z5.py\", line 30\r\n    lines = input_data.split('\\n')\r\nSyntaxError: expected 'except' or 'finally' block\r\n",
+        "passed": false,
+        "error": true,
+        "errorType": "RTE"
+      },
+      {
+        "testCaseId": 2,
+        "input": "[3,2,4]\n6",
+        "expected": "[1, 2]",
+        "actual": "  File \"C:\\Users\\nilam\\AppData\\Local\\Temp\\codeinsight_1775110373958_fctt1zyrn.py\", line 30\r\n    lines = input_data.split('\\n')\r\nSyntaxError: expected 'except' or 'finally' block\r\n",
+        "passed": false,
+        "error": true,
+        "errorType": "RTE"
+      },
+      {
+        "testCaseId": 3,
+        "input": "[3,3]\n6",
+        "expected": "[0, 1]",
+        "actual": "  File \"C:\\Users\\nilam\\AppData\\Local\\Temp\\codeinsight_1775110374155_d48xor1gi.py\", line 30\r\n    lines = input_data.split('\\n')\r\nSyntaxError: expected 'except' or 'finally' block\r\n",
+        "passed": false,
+        "error": true,
+        "errorType": "RTE"
+      },
+      {
+        "testCaseId": 4,
+        "input": "[1,5,8,3,9,2]\n11",
+        "expected": "[2, 4]",
+        "actual": "  File \"C:\\Users\\nilam\\AppData\\Local\\Temp\\codeinsight_1775110374311_857izzewt.py\", line 30\r\n    lines = input_data.split('\\n')\r\nSyntaxError: expected 'except' or 'finally' block\r\n",
+        "passed": false,
+        "error": true,
+        "errorType": "RTE"
+      }
+    ],
+    "submittedAt": "2026-04-02T06:12:54.474Z"
+  }
+]
